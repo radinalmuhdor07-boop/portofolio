@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Radinal Muhdor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="profile">
+            <img src="profile.jpg" alt="Foto Profil Radinal Muhdor">
+            <h1>Radinal Muhdor</h1>
+        </div>
+        <div class="social-media">
+            <a href="https://instagram.com/radinnn212" target="_blank">IG: radinnn212</a>
+            <a href="https://tiktok.com/@rdinn21" target="_blank">TikTok: rdinn21</a>
+        </div>
+    </header>
+    <section id="about">
+        <h2>Data Diri</h2>
+        <p><strong>Nama:</strong> Radinal Muhdor</p>
+        <p><strong>TTL:</strong> Bondowoso, 25 November 2008</p>
+        <p><strong>Pendidikan:</strong></p>
+        <ul>
+            <li>SD: Wonosari 1</li>
+            <li>SMP: Tenggarang 2</li>
+            <li>SMK: SMK 1 Bondowoso</li>
+        </ul>
+        <p><strong>Status:</strong> Pelajar RPL</p>
+    </section>
+    <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <p>Saya lebih suka di bidang olahraga, seperti lari, renang, futsal dan lain lainnya</p>
+    </section>
+    <section id="resume">
+        <h2>Resume Singkat</h2>
+        <p>Saya menguasai desain grafis, HTML, CSS, dan Flutter.</p>
+    </section>
+    <section id="keahlian">
+        <h2>Keahlian</h2>
+        <div class="skill">
+            <h3>Desain</h3>
+            <p>Mendesain tampilan visual yang bersih, estetis, dan mudah digunakan.</p>
+        </div>
+        <div class="skill">
+            <h3>HTML, CSS & Flutter</h3>
+            <p>Membangun antarmuka web dan aplikasi mobile dengan HTML, CSS, serta Flutter.</p>
+        </div>
+        <div class="skill">
+            <h3>Menggambar</h3>
+            <p>Drawing tangan secara manual, membuat sketsa dan ilustrasi.</p>
+        </div>
+    </section>
+    <script>
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
